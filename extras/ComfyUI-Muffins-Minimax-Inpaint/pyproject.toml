@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-muffins-minimax-inpaint"
+version = "0.1.1"
+description = "Mask-aware video inpainting and outpainting tools for MiniMax H3 in ComfyUI."
+authors = [{ name = "Muffins Minimax Inpaint contributors" }]
+license = { file = "LICENSE" }
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy"]
+
+[project.urls]
+Upstream = "https://github.com/nuvulabs/ComfyUI-MiniMaxH3-Inpaint"
+
+[tool.comfy]
+DisplayName = "Muffins Minimax Inpaint"

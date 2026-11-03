@@ -144,3 +144,16 @@ Restart ComfyUI after installing or updating.
 8. Use `Estimate Video Orientation` when you want automatic yaw, pitch, and roll starting values.
 
 
+
+## MiniMax H3 editing nodes (separate install)
+
+The repository also includes [Muffins Minimax Inpaint](extras/ComfyUI-Muffins-Minimax-Inpaint),
+a standalone extension containing preparation, native-mask sampling, opening-frame
+guide and source-restoring composite nodes for MiniMax H3.
+
+Copy `extras/ComfyUI-Muffins-Minimax-Inpaint` into your ComfyUI `custom_nodes`
+folder as a sibling of this repository, then restart ComfyUI. The nested folder
+is not loaded automatically. If that extension is already installed, update its
+existing copy rather than installing a duplicate. Its README documents inputs,
+dependencies, limitations, testing and upstream MIT attribution. Existing
+panoramic nodes and their loader are unchanged.

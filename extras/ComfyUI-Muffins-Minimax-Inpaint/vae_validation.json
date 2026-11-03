@@ -1,0 +1,66 @@
+{
+  "vae": "minimax_h3_video_vae_int8_convrot.safetensors",
+  "tests": [
+    {
+      "mode": "inpaint",
+      "video_latent_shape": [
+        1,
+        24,
+        2,
+        4,
+        4
+      ],
+      "audio_latent_shape": [
+        1,
+        32,
+        2,
+        8
+      ],
+      "decoded_shape": [
+        5,
+        64,
+        64,
+        3
+      ],
+      "restored_shape": [
+        5,
+        64,
+        64,
+        3
+      ],
+      "restored_source_exact": true,
+      "completed_opening_frame_exact": false
+    },
+    {
+      "mode": "outpaint",
+      "video_latent_shape": [
+        1,
+        24,
+        17,
+        4,
+        4
+      ],
+      "audio_latent_shape": [
+        1,
+        32,
+        2,
+        93
+      ],
+      "decoded_shape": [
+        56,
+        64,
+        64,
+        3
+      ],
+      "restored_shape": [
+        49,
+        64,
+        64,
+        3
+      ],
+      "restored_source_exact": true,
+      "completed_opening_frame_exact": true
+    }
+  ],
+  "elapsed_seconds": 2.21
+}

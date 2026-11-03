@@ -1,0 +1,25 @@
+test_anchor_adds_frame_zero_without_mutating_existing_guides (__main__.GuideTests.test_anchor_adds_frame_zero_without_mutating_existing_guides) ... ok
+test_duplicate_opening_image_guide_is_rejected (__main__.GuideTests.test_duplicate_opening_image_guide_is_rejected) ... ok
+test_no_anchor_does_not_encode_or_change_conditioning (__main__.GuideTests.test_no_anchor_does_not_encode_or_change_conditioning) ... ok
+test_alignment_padding_does_not_edit_source (__main__.PreparationTests.test_alignment_padding_does_not_edit_source) ... ok
+test_all_white_matches_empty_h3_latent (__main__.PreparationTests.test_all_white_matches_empty_h3_latent) ... ok
+test_bad_mask_timeline_is_rejected (__main__.PreparationTests.test_bad_mask_timeline_is_rejected) ... ok
+test_completed_opening_frame_and_original_pixels (__main__.PreparationTests.test_completed_opening_frame_and_original_pixels) ... ok
+test_feather_handles_thin_edits_and_soft_mask_strength (__main__.PreparationTests.test_feather_handles_thin_edits_and_soft_mask_strength) ... ok
+test_feather_reaches_boundary_without_half_strength_jump (__main__.PreparationTests.test_feather_reaches_boundary_without_half_strength_jump) ... ok
+test_hidden_overlap_does_not_change_visible_edit_or_source (__main__.PreparationTests.test_hidden_overlap_does_not_change_visible_edit_or_source) ... ok
+test_inpaint_requires_mask (__main__.PreparationTests.test_inpaint_requires_mask) ... ok
+test_inversion_does_not_invert_automatic_padding (__main__.PreparationTests.test_inversion_does_not_invert_automatic_padding) ... ok
+test_outpaint_preserves_geometry_and_all_four_edges (__main__.PreparationTests.test_outpaint_preserves_geometry_and_all_four_edges) ... ok
+test_single_pixel_at_last_corner_is_not_lost (__main__.PreparationTests.test_single_pixel_at_last_corner_is_not_lost) ... ok
+test_static_mask_broadcast_and_aligned_tail (__main__.PreparationTests.test_static_mask_broadcast_and_aligned_tail) ... ok
+test_temporal_max_pool_keeps_brief_moving_mask (__main__.PreparationTests.test_temporal_max_pool_keeps_brief_moving_mask) ... ok
+test_v3_schemas (__main__.PreparationTests.test_v3_schemas) ... ok
+test_default_native_route_keeps_paired_mask_and_selected_sampler (__main__.SamplerTests.test_default_native_route_keeps_paired_mask_and_selected_sampler) ... ok
+test_known_pixels_have_correct_noise_and_clean_prediction (__main__.SamplerTests.test_known_pixels_have_correct_noise_and_clean_prediction) ... ok
+test_real_euler_loop_routes_masks_without_native_model_conditions (__main__.SamplerTests.test_real_euler_loop_routes_masks_without_native_model_conditions) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.093s
+
+OK
